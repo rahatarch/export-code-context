@@ -43,9 +43,7 @@ Instead of manually copying and pasting dozens of files, "Export Code Context" d
   <tr>
     <td align="center">
       <a href="https://github.com/rahatarch">
-        <img src="https://raw.githubusercontent.com/rahatarch/export-code-context/main/assets/profile.png" width="120px;" alt="Rahat Hasan"/>
-        <br />
-        <sub><b>Rahat Hasan</b></sub>
+        <b>Rahat Hasan</b>
       </a>
     </td>
     <td valign="top">
